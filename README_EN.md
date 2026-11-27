@@ -23,7 +23,7 @@
 
 The main window opens to the **One-Click Subtitling** workbench—simply pick your media file, transcription method, and translation configuration to start the automated pipeline:
 
-![One-Click Subtitling Main Interface](docs/screenshots/01-oneclick.png)
+![One-Click Subtitling Main Interface](docs/screenshots/en-US/01-oneclick.png)
 
 ---
 
@@ -108,7 +108,7 @@ Ideal when you want to drop in a media file and get finished translated subtitle
 
 Ideal when you only need a source-language timed `.srt` file or want to inspect/adjust timestamps before translating:
 
-![Media Transcription Page](docs/screenshots/02-transcription.png)
+![Media Transcription Page](docs/screenshots/en-US/02-transcription.png)
 
 - **Multi-Engine & Multi-Mode**: Supports local **MOSS**, four local **Whisper** engines, and **Online ASR API (Beta)**. Whisper's engine and model selectors sit on one row, with recognition mode and language directly below; **Advanced Settings** reveals parameters supported by the selected engine.
 - **Three Recognition Modes**:
@@ -126,7 +126,7 @@ Ideal when you only need a source-language timed `.srt` file or want to inspect/
 
 Ideal for context-rich translation of existing `.srt` files or newly transcribed subtitles:
 
-![Subtitle Translation and Context Settings](docs/screenshots/03-translation.png)
+![Subtitle Translation and Context Settings](docs/screenshots/en-US/03-translation.png)
 
 - **Strict Timeline Preservation & ID Validation**: Importing an `.srt` validates subtitle IDs, text, and timestamps. Only subtitle IDs and text are sent to the model; the output `.srt` strictly preserves the original timestamps, merges results by ID verification, and supports targeted re-translation for any problematic IDs.
 - **Batch & Context Modes**:
@@ -143,7 +143,7 @@ Ideal for context-rich translation of existing `.srt` files or newly transcribed
 
 #### Task History & Recovery
 
-![Task History and Checkpoint Recovery](docs/screenshots/07-task-history.png)
+![Task History and Checkpoint Recovery](docs/screenshots/en-US/07-task-history.png)
 
 - Under **Task History**, view recent tasks with output file, processing mode, status, and timestamp, alongside actions for **Open Folder**, **Live API Response**, **View Logs**, **Resume Translation**, **Resume Transcription**, **Advanced Recovery**, **Recover Subtitles from API Results**, and removing single or all history entries.
 - If the original translation service was deleted or its credentials expired, recovery validates the SRT and checkpoint data and loads an editable form so you can choose another valid service/model before continuing.
@@ -151,7 +151,7 @@ Ideal for context-rich translation of existing `.srt` files or newly transcribed
 
 #### Live API Response & Task Logs
 
-![Live API Response Window](docs/screenshots/04-api-monitor.png)
+![Live API Response Window](docs/screenshots/en-US/04-api-monitor.png)
 
 - **Live API Response**: Streams translated text in real time during translation, or shows readable text, chunk index, status, and token `usage` during online transcription. Errors longer than 1,000 characters show a concise summary in the UI while saving the full payload to disk; auto-scroll follows the latest output and pauses if you scroll up to inspect history.
 - **View Logs**: Displays concise media metadata, engine checks, and per-word warnings in the UI, while full execution logs are saved to per-task log files.
@@ -162,7 +162,7 @@ Ideal for context-rich translation of existing `.srt` files or newly transcribed
 
 Under **Settings → Environments & Models**, you can deploy local transcription engines and models with one click or manage them individually:
 
-![Environments and Models in Settings](docs/screenshots/05-environment-deploy.png)
+![Environments and Models in Settings](docs/screenshots/en-US/05-environment-deploy.png)
 
 ### Local Whisper Engines & Model Formats
 
@@ -181,7 +181,7 @@ Four built-in Whisper inference engines are supported, with the following model 
 
 ### General Settings & Download Acceleration
 
-![General Settings and About Page](docs/screenshots/08-settings-about.png)
+![General Settings and About Page](docs/screenshots/en-US/08-settings-about.png)
 
 - **General Settings**: Change UI language, customize **Data Storage Location** (defaults to `runtime/`; takes effect after restart while existing tasks remain in the previous folder), and run **Clear Cache** to clean temporary files without touching task history or finished subtitles.
 - **Download Source & Mirror Fallback**: In any deployment/download dialog, choose between **Official sources** and **Prefer China mirrors** (saved in `config/download_source.local.json`; defaults to **Prefer China mirrors** on first launch in Simplified Chinese, and **Official sources** in other languages).
@@ -203,7 +203,7 @@ Four built-in Whisper inference engines are supported, with the following model 
 
 Click **★ About choosing transcription models in this tool · Click here** at the top of the workspace anytime to view the built-in guide:
 
-![Transcription Model Selection Guide Dialog](docs/screenshots/06-model-guide.png)
+![Transcription Model Selection Guide Dialog](docs/screenshots/en-US/06-model-guide.png)
 
 > Not sure which setup to pick? Just share your PC specs with an AI assistant (like ChatGPT, Gemini, or Doubao) for advice.
 

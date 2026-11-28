@@ -8,6 +8,9 @@
 
 **果汁再来一杯！· 快速AI烤肉工具**（英文品牌：**Juice Mou Ippai**，日文名：**ジュース もう 一杯**）是一款面向 Windows 桌面用户的 AI 音视频转录与字幕翻译工具。软件开箱即用，内置 FFmpeg / FFprobe，集成 **一键烤肉**、**媒体转录**、**字幕翻译** 三大工作流与完善的 **任务断点恢复** 机制，既支持本地部署 MOSS / Whisper 多引擎离线识别，也支持接入在线 ASR 与大模型翻译 API。
 
+> [!IMPORTANT]
+> **安装路径必看**：请务必将本工具解压并放置在**全英文路径**下（例如 `D:\Juice-Mou-Ippai`），路径中切勿包含中文、日文等非英文字符，否则调用本地转录引擎与模型时可能会报错。
+
 ### 核心亮点
 
 - **三种灵活工作流**：支持视频/音频「一键烤肉」直出目标语言字幕、纯「媒体转录」生成带时间轴 SRT，以及导入现有 SRT 进行「字幕翻译」。
@@ -29,7 +32,10 @@
 
 ## ⚡ 超快速上手（30 秒看懂怎么用）
 
-1. **下载解压就能跑**：从 [Releases 页面](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases) 下载 Windows x64 ZIP，完整解压到可写文件夹后双击 `Juice-Mou-Ippai.exe`（无需配置 Python 或安装 FFmpeg）。
+> [!IMPORTANT]
+> **请务必将本工具解压并放置在全英文路径下**（例如 `D:\Juice-Mou-Ippai`），路径中请勿包含中文、日文等非英文字符，否则调用本地转录引擎和模型时可能会报错。
+
+1. **下载解压就能跑**：从 [Releases 页面](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases) 下载 Windows x64 ZIP，完整解压到可写的**全英文路径**文件夹后双击 `Juice-Mou-Ippai.exe`（无需配置 Python 或安装 FFmpeg）。
 2. **首次启动二选一**：
    - 要用**本地模型离线识别**：弹窗选 **「是，现在部署」**，在「设置 → 环境与模型」按电脑配置一键下载 MOSS 或 Whisper 引擎/模型（简体中文界面默认优先国内镜像）。
    - 只用**在线 API 或翻译已有 `.srt`**：弹窗选 **「否，稍后再说」** 直接进入主界面，在「设置 → API 服务」配置好服务与密钥即可。
@@ -47,7 +53,7 @@
 ### 1. 下载与启动
 
 1. 前往项目 [Releases 页面](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases) 下载最新版本的 Windows x64 压缩包（例如 `juice-mou-ippai-ai-subtitle-v0.1.0-rc1-windows-x64.zip`）。
-2. 将压缩包**完整解压**到一个**可写文件夹**中（请勿直接在压缩软件内双击运行，也不要单独把 `.exe` 拖出文件夹）。
+2. 将压缩包**完整解压**到一个**可写的全英文路径文件夹**中（例如 `D:\Juice-Mou-Ippai`，切勿包含中文/日文等非英文字符，否则本地转录引擎与模型可能报错；请勿直接在压缩软件内双击运行，也不要单独把 `.exe` 拖出文件夹）。
 3. 双击目录中的 `Juice-Mou-Ippai.exe` 即可启动。
 4. 界面语言支持 **简体中文**、**日语**、**英语** 或 **跟随系统**，可在「设置 → 通用设置」中切换（更改后重启生效）。
 
@@ -264,7 +270,7 @@ Whisper 是目前最主流的开源语音识别系列，不同模型与推理引
 <details>
 <summary><strong>1. 双击 Juice-Mou-Ippai.exe 没反应或提示缺少文件怎么办？</strong></summary>
 
-请确认您已将 GitHub Releases 下载的 ZIP 压缩包**完整解压到一个具有写入权限的文件夹**中（例如 `D:\Juice-Mou-Ippai`），不要在压缩软件预览窗口内直接双击运行，也不要单独把 `Juice-Mou-Ippai.exe` 移动到别处。`_internal/` 与 `tools/` 目录必须与主程序保持在同一级目录中。
+请确认您已将 GitHub Releases 下载的 ZIP 压缩包**完整解压到一个具有写入权限的全英文路径文件夹**中（例如 `D:\Juice-Mou-Ippai`，路径中不要包含中文或日文等非英文字符，以免本地转录引擎或模型调用失败），不要在压缩软件预览窗口内直接双击运行，也不要单独把 `Juice-Mou-Ippai.exe` 移动到别处。`_internal/` 与 `tools/` 目录必须与主程序保持在同一级目录中。
 
 </details>
 

@@ -8,6 +8,9 @@
 
 **Juice Mou Ippai! · Fast AI Subtitling Tool** (brand name: **Juice Mou Ippai**) is a desktop AI media transcription and subtitle translation tool for Windows. Ready to use out of the box with bundled FFmpeg / FFprobe, it brings together three core workflows—**One-Click Subtitling**, **Media Transcription**, and **Subtitle Translation**—along with robust **checkpoint recovery**. You can deploy local MOSS / Whisper engines for offline speech recognition or connect online ASR and LLM translation APIs.
 
+> [!IMPORTANT]
+> **Important Path Requirement**: Always extract and place this tool in an **English-only (ASCII) path** (for example, `D:\Juice-Mou-Ippai`). Avoid Chinese, Japanese, or other non-ASCII characters in the folder path, or invoking local transcription engines and models may fail with errors.
+
 ### Key Highlights
 
 - **Three Flexible Workflows**: Run **One-Click Subtitling** on video/audio to produce translated subtitles directly, use **Media Transcription** to generate timestamped SRT files, or import an existing SRT into **Subtitle Translation**.
@@ -29,7 +32,10 @@ The main window opens to the **One-Click Subtitling** workbench—simply pick yo
 
 ## ⚡ Super Quick Start (Understand It in 30 Seconds)
 
-1. **Download, Extract, and Launch**: Grab the Windows x64 ZIP from the [Releases page](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases), extract the entire archive into a writable folder, and double-click `Juice-Mou-Ippai.exe` (no Python or FFmpeg setup required).
+> [!IMPORTANT]
+> **Always extract and place this tool in an English-only (ASCII) path** (for example, `D:\Juice-Mou-Ippai`). Avoid Chinese, Japanese, or other non-ASCII characters in the folder path, otherwise invoking local transcription engines and models may fail with errors.
+
+1. **Download, Extract, and Launch**: Grab the Windows x64 ZIP from the [Releases page](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases), extract the entire archive into a writable **English-only folder**, and double-click `Juice-Mou-Ippai.exe` (no Python or FFmpeg setup required).
 2. **Choose on First Launch**:
    - Want **offline local recognition**? Click **Yes, Deploy Now** in the prompt and download MOSS or a Whisper engine/model for your hardware under **Settings → Environments & Models** (**Prefer China mirrors** is selected by default when the UI is in Simplified Chinese; **Official sources** otherwise).
    - Prefer **online APIs or translating an existing `.srt`**? Click **No, Maybe Later** to enter the main window, and configure your provider and API key under **Settings → API Services**.
@@ -47,7 +53,7 @@ For end users, this project is distributed exclusively as a **portable Windows x
 ### 1. Download & Launch
 
 1. Go to the project's [Releases page](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases) and download the latest Windows x64 ZIP archive (e.g., `juice-mou-ippai-ai-subtitle-v0.1.0-rc1-windows-x64.zip`).
-2. **Extract the entire archive** to a **writable folder** (do not run it directly inside an archive viewer, and do not move `.exe` out of the folder on its own).
+2. **Extract the entire archive** to a **writable English-only (ASCII) folder** (e.g., `D:\Juice-Mou-Ippai`; avoid Chinese, Japanese, or other non-ASCII characters so local transcription engines and models do not error out; do not run it directly inside an archive viewer, and do not move `.exe` out of the folder on its own).
 3. Double-click `Juice-Mou-Ippai.exe` inside the extracted folder to launch.
 4. The UI supports **Simplified Chinese**, **Japanese**, **English**, or **Follow System**, configurable under **Settings → General Settings** (takes effect after restart).
 
@@ -264,7 +270,7 @@ Whisper is currently the most mainstream open-source speech recognition family, 
 <details>
 <summary><strong>1. Nothing happens when double-clicking Juice-Mou-Ippai.exe, or missing-file errors appear?</strong></summary>
 
-Make sure you **extracted the entire ZIP archive** from GitHub Releases into a **writable folder** (for example, `D:\Juice-Mou-Ippai`). Do not launch the `.exe` directly inside an archive preview window, and do not move `Juice-Mou-Ippai.exe` elsewhere on its own—`_internal/` and `tools/` must stay in the same directory next to the executable.
+Make sure you **extracted the entire ZIP archive** from GitHub Releases into a **writable, English-only (ASCII) folder** (for example, `D:\Juice-Mou-Ippai`, without Chinese, Japanese, or other non-ASCII characters so local transcription engines and models work properly). Do not launch the `.exe` directly inside an archive preview window, and do not move `Juice-Mou-Ippai.exe` elsewhere on its own—`_internal/` and `tools/` must stay in the same directory next to the executable.
 
 </details>
 

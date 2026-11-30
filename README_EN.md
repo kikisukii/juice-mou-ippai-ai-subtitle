@@ -104,7 +104,7 @@ Ideal when you want to drop in a media file and get finished translated subtitle
 
 - **Automatic Input Detection**: Importing a video or audio file runs **Audio Preparation → Transcription → Subtitle Translation** in sequence. Dropping an `.srt` file directly skips transcription and goes straight to translation.
 - **Transcription Options**: Choose between local **MOSS**, local **Whisper** (selectable engine, matching-format model, and recognition mode), and **Online API (Beta)**. Local choices dynamically reflect registered and available engines/models. MOSS defaults to a **Batch Size** of `15` (with rolling slot scheduling), which can be lowered if VRAM is tight.
-- **Translation Config & Extra Context**: Choose your translation model, **Translation Presets** (shared with the **Subtitle Translation** page; selecting one loads its preset languages and hidden notes, while manually adjusted page languages take priority), **Source Language**, **Target Language**, and **Model Reasoning** (off by default). You can also add episode-specific notes in **More Content Info** (mapped to prompt placeholder `{{more_info}}`, working alongside preset `{{background}}` and `{{extra_notes}}`, with empty sections omitted automatically).
+- **Translation Config & Extra Context**: Choose your translation model, **Translation Presets** (shared with the **Subtitle Translation** page; selecting one loads its preset languages and hidden notes, while manually adjusted page languages take priority), **Source Language**, **Target Language**, **Model Reasoning** (off by default), and **Max request size per batch** (defaults to `500`; when using slower-responding models such as the Gemini 4 series, large batches can exceed the 60s response wait and time out—lowering this value, e.g., to `50`, is recommended). You can also add episode-specific notes in **More Content Info** (mapped to prompt placeholder `{{more_info}}`, working alongside preset `{{background}}` and `{{extra_notes}}`, with empty sections omitted automatically).
 - **Pause & Adjust Mid-Task**: The bottom bar displays confirmed progress by stage (e.g., *"Transcription complete; translation paused (confirmed/total)"*). The primary button cycles through **Start / Pause / Resume**—pausing saves confirmed output at natural boundaries, and **Start Over** appears alongside **Resume**. While paused, you can change the transcription method/engine/model or switch translation service/model/reasoning and continue the remaining work.
 - **Monitoring & Output**: Open **Live API Response** or **View Logs** at any time, and click **Open Folder** once finished.
 
@@ -320,6 +320,13 @@ Yes.
 <summary><strong>7. Why do some advanced transcription settings seem to have no effect on certain engines?</strong></summary>
 
 In **Media Transcription**, advanced settings are passed through by each engine's adapter only within what that engine supports (for example, `WhisperX` batched inference does not use the three decoding filter thresholds, and `whisper.cpp` maps parameters to its supported CLI flags). In addition, changes to UI language or **Data Storage Location** in **General Settings** take effect after **restarting the application**.
+
+</details>
+
+<details>
+<summary><strong>8. What should I do if translation API requests keep timing out?</strong></summary>
+
+By default, the app sends up to `500` subtitle lines per batch. With slower-responding models such as the **Gemini 4 series**, large batches may exceed the 60-second response wait and time out before returning a reply. Lower **Max request size per batch** directly on the **One-Click Subtitling** page (or under Advanced Settings in **Subtitle Translation**)—for example, to `50`—for much higher reliability.
 
 </details>
 

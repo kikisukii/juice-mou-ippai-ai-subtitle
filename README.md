@@ -7,6 +7,7 @@
 [![Release](https://img.shields.io/github/v/release/kikisukii/juice-mou-ippai-ai-subtitle?include_prereleases&label=Release&color=3b82f6)](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6)
 [![License](https://img.shields.io/badge/License-Freeware%20%28Non--Commercial%29-22c55e)](#声明与许可)
+[![Bilibili](https://img.shields.io/badge/Bilibili-%E8%A7%86%E9%A2%91%E6%95%99%E7%A8%8B-fb7299?logo=bilibili&logoColor=white)](https://www.bilibili.com/video/BV1eW1uzmEmf/)
 
 > **Windows 10 / 11 x64** · 支持 **简体中文 / 日本語 / English** · **完全免费 · 谨防倒卖收费**
 
@@ -35,6 +36,8 @@
 ---
 
 ## ⚡ 超快速上手（30 秒看懂怎么用）
+
+📺 **不想看字？直接看 B 站实机演示与新手教程**：[【完全免费】啃生肉自由！自用一键AI字幕工具，解压即用，连人名和上下文都能翻对！](https://www.bilibili.com/video/BV1eW1uzmEmf/)
 
 > [!IMPORTANT]
 > **请务必将本工具解压并放置在全英文路径下**（例如 `D:\Juice-Mou-Ippai`），路径中请勿包含中文、日文等非英文字符，否则调用本地转录引擎和模型时可能会报错。

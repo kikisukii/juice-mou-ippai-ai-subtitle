@@ -4,6 +4,10 @@
 
 **Juice Mou Ippai! · Fast AI Subtitling Tool** / **果汁再来一杯！· 快速AI烤肉工具**
 
+[![Release](https://img.shields.io/github/v/release/kikisukii/juice-mou-ippai-ai-subtitle?include_prereleases&label=Release&color=3b82f6)](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6)
+[![License](https://img.shields.io/badge/License-Freeware%20%28Non--Commercial%29-22c55e)](#免責事項とライセンス)
+
 > **Windows 10 / 11 x64** · **简体中文 / 日本語 / English** 対応 · **完全無料 · 無断転売や有料販売にご注意ください**
 
 **ジュース もう 一杯！· 高速AI字幕作成ツール**（ブランド名：**Juice Mou Ippai**）は、Windows デスクトップ向けの AI 音声文字起こし・字幕翻訳ツールです。FFmpeg / FFprobe を標準同梱し、解凍するだけでそのまま使える構成となっており、**「ワンクリック字幕作成」**・**「メディア文字起こし」**・**「字幕翻訳」** の 3 つのワークフローと充実した **チェックポイント復元機能** を備えています。ローカル環境に MOSS / Whisper を構築してオフラインで文字起こしを行うことも、オンライン ASR・翻訳 API を利用することもできます。

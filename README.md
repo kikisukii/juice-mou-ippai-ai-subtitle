@@ -4,6 +4,10 @@
 
 **Juice Mou Ippai! · Fast AI Subtitling Tool**
 
+[![Release](https://img.shields.io/github/v/release/kikisukii/juice-mou-ippai-ai-subtitle?include_prereleases&label=Release&color=3b82f6)](https://github.com/kikisukii/juice-mou-ippai-ai-subtitle/releases)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6)
+[![License](https://img.shields.io/badge/License-Freeware%20%28Non--Commercial%29-22c55e)](#声明与许可)
+
 > **Windows 10 / 11 x64** · 支持 **简体中文 / 日本語 / English** · **完全免费 · 谨防倒卖收费**
 
 **果汁再来一杯！· 快速AI烤肉工具**（英文品牌：**Juice Mou Ippai**，日文名：**ジュース もう 一杯**）是一款面向 Windows 桌面用户的 AI 音视频转录与字幕翻译工具。软件开箱即用，内置 FFmpeg / FFprobe，集成 **一键烤肉**、**媒体转录**、**字幕翻译** 三大工作流与完善的 **任务断点恢复** 机制，既支持本地部署 MOSS / Whisper 多引擎离线识别，也支持接入在线 ASR 与大模型翻译 API。
